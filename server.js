@@ -10,7 +10,7 @@ app.use(express.static(path.join(__dirname, 'public')));
 const PORT = process.env.PORT || 3000;
 const ADMIN_PIN = process.env.ADMIN_PIN || '1234';
 // Separate database so your UniversityDB test data stays untouched
-const MONGO_URL = process.env.MONGO_URL || 'mongodb://127.0.0.1:27017/StudentRecordsDB';
+const MONGO_URL = process.env.MONGO_URI || 'mongodb://127.0.0.1:27017/StudentRecordsDB';
 
 mongoose
   .connect(MONGO_URL)
